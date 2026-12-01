@@ -21,6 +21,7 @@
         "bp4f_tps25990",
         "bp4f_xdpe12284",
         "bp4f_xdpe152c4",
+        "ct7148",
         "fbcpld_generic",
         "fbfancpld",
         "fboss_iob_gpio",
@@ -44,7 +45,11 @@
         "ledtrig_timer",
         "leh800b_pdbcpld",
         "leh800b_scmcpld",
+        "m2w6940_cpld",
+        "m2w6940_fancpld",
+        "m2w6940_platform",
         "m6060actl_scmcpld",
+        "micas_fpga_info",
         "mp3_fancpld",
         "mp3_scmcpld",
         "mp3_smbcpld",
@@ -62,7 +67,13 @@
         "w800_fancpld",
         "w800_scmcpld",
         "w800b_smbcpld",
-        "w800c_smbcpld"
+        "w800c_smbcpld",
+        "wb_csu550",
+        "wb_ucd9081",
+        "wb_xdpe132g5c_pmbus"
     ],
-    "sharedKmods": []
+    "sharedKmods": [
+        "micas_i2c",
+        "micas_cpld"
+    ]
 }
